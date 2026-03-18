@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Survey Form</title>
+</head>
+
+<body>
+
+    <h1>Student's Survey</h1>
+
+    <p>
+        Please fill in the survey form below. Your responses will help us understand
+        student's opinions and improve our services as an institution.
+    </p>
+
+    <form>
+
+        <h3>Personal Information</h3>
+
+        <label>First Name:</label><br>
+        <input type="text" name="firstname" placeholder="Enter first name">
+        <br><br>
+
+        <label>Last Name:</label><br>
+        <input type="text" name="lastname" placeholder="Enter last name">
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob">
+        <br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email" placeholder="Enter email">
+        <br><br>
+
+        <h3>Gender</h3>
+
+        <input type="radio" name="gender" value="male"> Male<br>
+        <input type="radio" name="gender" value="female"> Female<br>
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <h3>Technology Usage</h3>
+
+        <label>Which devices do you use frequently?</label><br>
+        <input type="checkbox" name="device" value="laptop"> Laptop<br>
+        <input type="checkbox" name="device" value="phone"> Smartphone<br>
+        <input type="checkbox" name="device" value="tablet"> Tablet<br>
+        <input type="checkbox" name="device" value="desktop"> Desktop Computer
+        <br><br>
+
+        <h3>Opinion Question</h3>
+
+        <label>What is your opinion on the phrase "UBUNTU"?</label><br>
+        <textarea rows="4" cols="40" placeholder="Write your opinion here"></textarea>
+        <br><br>
+
+        <h3>Overall Experience</h3>
+
+        <label>How satisfied are you with modern web technologies?</label><br>
+
+        <select name="satisfaction">
+            <option>Very Satisfied</option>
+            <option>Satisfied</option>
+            <option>Neutral</option>
+            <option>Dissatisfied</option>
+            <option>Very Dissatisfied</option>
+        </select>
+
+        <br><br>
+
+        <h3>Submit Your Survey</h3>
+
+        <input type="submit" value="Submit Survey">
+        <input type="reset" value="Clear Form">
+        <input type="button" value="Cancel">
+
+    </form>
+
+</body>
+
+<footer>
+    <p>2405755@student.kcau.ac.ke</p>
+</footer>
+
+</html>
